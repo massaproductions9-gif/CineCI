@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;550;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Times New Roman", Times, Baskerville, Georgia, serif;
+  --font-sans: "Times New Roman", Times, Baskerville, Georgia, serif;
+  --font-mono: "Times New Roman", Times, Baskerville, Georgia, serif;
+
+  --color-amber-50: #fff7ed;
+  --color-amber-100: #ffedd5;
+  --color-amber-200: #fed7aa;
+  --color-amber-300: #fdba74;
+  --color-amber-400: #fb923c;
+  --color-amber-500: #f97316;
+  --color-amber-600: #ea580c;
+  --color-amber-700: #c2410c;
+  --color-amber-800: #9a3412;
+  --color-amber-900: #7c2d12;
+  --color-amber-950: #431407;
+
+  --color-yellow-50: #fff7ed;
+  --color-yellow-100: #ffedd5;
+  --color-yellow-200: #fed7aa;
+  --color-yellow-300: #fdba74;
+  --color-yellow-400: #fb923c;
+  --color-yellow-500: #f97316;
+  --color-yellow-600: #ea580c;
+  --color-yellow-700: #c2410c;
+  --color-yellow-800: #9a3412;
+  --color-yellow-900: #7c2d12;
+  --color-yellow-950: #431407;
+}
+
+/* Global font calligraphie Times New Roman and visual visibility rules */
+* {
+  font-family: "Times New Roman", Times, Baskerville, Georgia, serif !important;
+}
+
+body, html {
+  background-color: #050505 !important;
+  color: #ffffff !important;
+}
+
+/* Ensure all textual element structures are pure white and readable */
+h1, h2, h3, h4, h5, h6, p, span, a, button, input, textarea, select, label, li, td, th {
+  color: #ffffff !important;
+}
+
+/* Preserve select interactive text accents to retain a professional theme hierarchy in premium orange */
+.text-amber-500, .text-amber-400, .text-yellow-400, .text-yellow-500, .text-orange-500, .text-orange-400 {
+  color: #f97316 !important;
+}
+.text-emerald-400, .text-emerald-500 {
+  color: #34d399 !important;
+}
+.text-sky-400, .text-sky-500, .text-sky-600 {
+  color: #38bdf8 !important;
+}
+
+/* Ensure placeholder visibility so fields aren't completely blank until typed */
+::-webkit-input-placeholder {
+  color: rgba(255, 255, 255, 0.4) !important;
+}
+:-moz-placeholder {
+  color: rgba(255, 255, 255, 0.4) !important;
+}
+::-moz-placeholder {
+  color: rgba(255, 255, 255, 0.4) !important;
+}
+:-ms-input-placeholder {
+  color: rgba(255, 255, 255, 0.4) !important;
+}
+
+/* Base Editorial Accents */
+.editorial-title {
+  font-family: "Times New Roman", Times, Baskerville, Georgia, serif !important;
+  font-style: italic;
+}
+
+.tracking-widest-editorial {
+  letter-spacing: 0.25em;
+}
+
+/* Custom scrollbars for clean aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #444;
+}
